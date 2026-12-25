@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz T1 · 602 · Part 2](previewimage.png)
 
+## History
+
+By the late 1980s the Mercedes-Benz T1 had already spent more than a decade on European delivery rounds. The van still carried its original Bremen nickname, even though Düsseldorf had begun building it in 1980 and subsequently took over production.
+
+A major revision in March 1989 brought two new diesels. The **308 D** used the 2.3-litre four-cylinder OM 601, while the **310 D** received the 2.9-litre five-cylinder OM 602. Aerodynamic changes helped the new engines cut fuel use. Mercedes-Benz measured a reduction of almost 23 per cent for a flat-roof panel van travelling at a steady 100 km/h.
+
+The later 602 series served as a crew carrier, ambulance and police van as well as a delivery vehicle. The familiar short bonnet survived until the end of the German T1 production run in 1995, when the first Sprinter took over.
+
 ## Installation
 
 1. [Download 900001602.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-T1-602-Part-2/raw/refs/heads/main/production/900001602.zip).
