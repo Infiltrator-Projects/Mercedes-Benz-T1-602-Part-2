@@ -1,0 +1,51 @@
+{
+  "kind": "truck",
+  "map": {
+    "bm602_308d_ambulance": "t602",
+    "bm602_308d_covered_flatbed": "t602",
+    "bm602_308d_flatbed": "t602",
+    "bm602_308d_minibus": "t602",
+    "bm602_308d_panel_van": "t602",
+    "bm602_308d_passenger_kombi": "t602",
+    "bm602_308d_service_van": "t602",
+    "bm602_310_police_crew": "t602",
+    "bm602_310d_covered_flatbed": "t602",
+    "bm602_310d_flatbed": "t602",
+    "bm602_310d_minibus": "t602",
+    "bm602_310d_panel_van": "t602",
+    "bm602_310d_passenger_kombi": "t602",
+    "bm602_310d_service_van": "t602",
+    "bm602_310d_ambulance": "t602"
+  },
+  "profiles": {
+    "t602": {
+      "side": [
+        96,
+        79,
+        40,
+        76,
+        45,
+        61,
+        55,
+        59,
+        70,
+        33,
+        78,
+        30,
+        82,
+        22,
+        182,
+        22,
+        193,
+        26,
+        199,
+        48,
+        200,
+        78
+      ],
+      "references": [
+        "https://www.kleinanzeigen.de/s-anzeige/mercedes-t1-310d-servo-abs-markise-hecktueren-h-kennz-48000km/3382700594-216-9564"
+      ]
+    }
+  }
+}
